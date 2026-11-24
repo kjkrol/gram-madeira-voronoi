@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"features": [
+{"geometry":{"coordinates":[[[1088,144],[1088,112],[1072,112],[1072,144],[1088,144]]],"type":"Polygon"},"id":"landcover/35","properties":{"landcover":"earth"},"type":"Feature"},
+{"geometry":{"coordinates":[[[1072,112],[1072,96],[1008,96],[1008,112],[1072,112]]],"type":"Polygon"},"id":"landcover/39","properties":{"landcover":"earth"},"type":"Feature"},
+{"geometry":{"coordinates":[[[1104,112],[1104,96],[1088,96],[1088,112],[1104,112]]],"type":"Polygon"},"id":"landcover/40","properties":{"landcover":"earth"},"type":"Feature"}
+]
+}

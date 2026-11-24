@@ -1,0 +1,26 @@
+{
+"type": "FeatureCollection",
+"features": [
+{"geometry":{"coordinates":[[[2160,1136],[2160,624],[2144,624],[2144,1136],[2160,1136]]],"type":"Polygon"},"id":"landcover/1","properties":{"clipped":"true","landcover":"rock"},"type":"Feature"},
+{"geometry":{"coordinates":[[[2048,624],[2048,1136],[2144,1136],[2144,624],[2048,624]]],"type":"Polygon"},"id":"landcover/2","properties":{"clipped":"true","landcover":"earth"},"type":"Feature"},
+{"geometry":{"coordinates":[[2056.99,1043.86],[2066.44,1112.48],[2067.28,1118.44]],"type":"LineString"},"id":"way/83927478","properties":{"highway":"residential"},"type":"Feature"},
+{"geometry":{"coordinates":[[2067.93,1129.36],[1972.42,1158.88],[1922.61,1177.11]],"type":"LineString"},"id":"way/84457722","properties":{"highway":"residential"},"type":"Feature"},
+{"geometry":{"coordinates":[[2138.94,861.32],[2157.64,875.2],[2160,876.5]],"type":"LineString"},"id":"way/110004702","properties":{"highway":"residential"},"type":"Feature"},
+{"geometry":{"coordinates":[[2118.02,846.1],[2086.51,772.13]],"type":"LineString"},"id":"way/110019602","properties":{"highway":"residential","oneway":"yes","sidewalk:both":"no"},"type":"Feature"},
+{"geometry":{"coordinates":[[2037.71,1004.13],[2079.24,1016.47],[2099.42,1026.33]],"type":"LineString"},"id":"way/111499200","properties":{"highway":"residential","oneway":"yes"},"type":"Feature"},
+{"geometry":{"coordinates":[[2040.96,945.66],[2049.11,963.33],[2059.22,980.86],[2063.85,986.17],[2090.95,1016.48],[2099.42,1026.33],[2112.23,1040.69],[2115.86,1045.75],[2118.55,1051.44],[2121.78,1063.83]],"type":"LineString"},"id":"way/111499201","properties":{"highway":"residential","sidewalk":"no"},"type":"Feature"},
+{"geometry":{"coordinates":[[2160,706.24],[2153.76,711.02],[2139.82,720.45],[2124.68,728.78],[2113.03,733.9],[2099.77,739.27],[2086.9,743.21],[2078.76,745.38]],"type":"LineString"},"id":"way/279547879","properties":{"highway":"secondary","lanes":"2","sidewalk:both":"separate"},"type":"Feature"},
+{"geometry":{"coordinates":[[2078.76,745.38],[2051.37,749.16],[2038.65,750.38],[2013.13,748.85],[1967.4,742.56]],"type":"LineString"},"id":"way/279547880","properties":{"highway":"secondary","lanes":"2","sidewalk:both":"separate"},"type":"Feature"},
+{"geometry":{"coordinates":[[2139.32,664.79],[2129.11,651.45],[2118.35,633.1],[2104.96,586.29],[2098.03,568.88]],"type":"LineString"},"id":"way/279547914","properties":{"highway":"residential","lanes":"1","oneway":"yes","sidewalk:both":"no"},"type":"Feature"},
+{"geometry":{"coordinates":[[2086.51,772.13],[2078.73,751.73],[2078.76,745.38]],"type":"LineString"},"id":"way/279547917","properties":{"highway":"residential","lanes":"1","oneway":"yes","sidewalk:both":"no"},"type":"Feature"},
+{"geometry":{"coordinates":[[2160,686.21],[2151.86,677.8],[2139.32,664.79]],"type":"LineString"},"id":"way/432995473","properties":{"highway":"residential","lanes":"1","oneway":"yes","sidewalk":"no"},"type":"Feature"},
+{"geometry":{"coordinates":[[2138.94,861.32],[2140.78,856.15],[2142.55,853.09],[2160,842.55]],"type":"LineString"},"id":"way/433013308","properties":{"highway":"residential","lanes":"1","sidewalk":"no"},"type":"Feature"},
+{"geometry":{"coordinates":[[2067.93,1129.36],[2067.28,1118.44]],"type":"LineString"},"id":"way/433018679","properties":{"highway":"residential","lanes":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[[2067.93,1129.36],[2076.87,1188.36]],"type":"LineString"},"id":"way/433018681","properties":{"highway":"residential","oneway":"yes"},"type":"Feature"},
+{"geometry":{"coordinates":[[2056.99,1043.86],[2055.43,1037.84],[2053.99,1033.26],[2037.71,1004.13]],"type":"LineString"},"id":"way/433018684","properties":{"highway":"residential","lanes":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[[1969.43,1107.7],[2035.27,1114.28],[2067.28,1118.44]],"type":"LineString"},"id":"way/433018686","properties":{"highway":"living_street"},"type":"Feature"},
+{"geometry":{"coordinates":[[2160,982.94],[2130.32,976.83],[2123.84,973.22],[2119.75,967.62],[2118.96,960.45],[2120.21,954.59],[2138.94,861.32]],"type":"LineString"},"id":"way/433284618","properties":{"highway":"residential"},"type":"Feature"},
+{"geometry":{"coordinates":[[2056.99,1043.86],[2017.1,1052.26],[1982.28,1061.5],[1964.54,1064.83]],"type":"LineString"},"id":"way/433284633","properties":{"highway":"residential"},"type":"Feature"},
+{"geometry":{"coordinates":[[2160,831.37],[2118.02,846.1],[2101.51,851.75],[2087.37,858.93],[2078.71,868.79],[2073.93,877.27],[2066.77,892.14],[2063,896.1],[2055.1,902.39],[2037.71,905.84],[2032.73,906.27],[2027.52,905.26],[2020.27,902.9],[2010.52,894.06],[1984.86,857.8],[1977.38,852.07],[1957.48,848.43],[1882.98,839.02],[1869.63,835.66],[1860.3,832.98]],"type":"LineString"},"id":"way/1346211412","properties":{"highway":"tertiary","lanes":"2","oneway":"no","sidewalk:left":"yes","sidewalk:right":"no"},"type":"Feature"}
+]
+}
