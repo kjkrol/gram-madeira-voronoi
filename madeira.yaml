@@ -1,0 +1,95 @@
+# Madeira, the whole island: 68 608 by 38 400 m round its middle, 4288 x 2400 cells of 16 m, the
+# sea round its coast five and a half kilometres at the least; the mosaic's board laid over
+# OpenStreetMap's own lines and kept in the level's tiles. The heights are the Terrain Tiles at
+# zoom 14, about 8 m a pixel.
+area:
+  centre: [-16.96055, 32.7554] # longitude, latitude
+  cells: [4288, 2400]
+  cell: 16 # metres
+  units: 16 # a world unit a metre
+ground: # the ground's own cells, by their corners and middles, metres: rock where one is as
+  # steep (rise over the side of a square of its area) or as high, sand by the sea, a forest by
+  # height where no land cover says
+  rock: {slope: 0.9, above: 1600}
+  sand: {within: 200, below: 20, share: 0.3}
+  forest: {from: 300, to: 1400, share: 0.45}
+cover: # what grows where: the land cover over most of a ground's own cell, from sources/cover
+  source: corine
+  file: sources/cover/corine-2018.json # CORINE Land Cover 2018 over the island
+  kinds: # by CORINE Land Cover's classes
+    woodland: [311, 313, 324] # broad-leaved, mixed, transitional
+    pinewood: [312]
+    heath: [322]
+    farmland: [221, 222, 242, 243] # vineyards, fruit, complex cultivation
+  sites: # within a Natura 2000 site the kinds named are another
+    - {site: PTMAD0001, of: [woodland], kind: laurisilva, # Laurissilva da Madeira
+      file: sources/cover/natura-PTMAD0001.json}
+fields: # a field over a block of 256 m, a sector of the world, where the land of its kinds
+  # covers a 64th of it or more (relief's 4 cells of its 16 by 16), round what of them lies there
+  - cells: [laurisilva, woodland, pinewood, heath, farmland] # what the land cover lays
+    kind: growth
+    grain: 256 # metres
+    share: 0.015625
+coast: # the land lies within OpenStreetMap's coastline, the island's and its islets', from
+  # sources/osm: the ways tagged natural=coastline as Overpass gave them on 23 November 2026
+  source: osm
+  file: sources/osm/coast.json
+  least: 0.5 # metres: the land within the line never lower, a step over the sea
+rivers: # OpenStreetMap's water lines from sources/osm, the ways tagged waterway as Overpass
+  # gave them on 23 November 2026, kept as streams and channels (the levadas); and km² drained by
+  # the heights: none, the board lays no water yet
+  source: osm
+  file: sources/osm/waterways.json
+  brook: 1000
+  stream: 2000
+  river: 3000
+  # a stream drawn in a bed of stone 6 m wide wall to wall where the map tells no width, its
+  # summer water in its middle, the bed cut 5 m into the ground at the most (a ribeira's walls)
+  bed: 6 # metres
+  cut: 5 # metres
+roads:
+  source: osm
+  lines: true
+  classes: [trunk, primary, secondary, tertiary, unclassified, residential, living_street,
+    service, track]
+  # what the board lays beside the roads
+  kinds: [pedestrian, square, pavement, crossing, steps, parking]
+# the sea's bed, as deep as the tiles tell at a zoom that has the sea's depths, the finer ones
+# having none: told to the picture alone, the sea's ground staying at 0 m
+bed:
+  zoom: 10
+  deepest: 100 # metres
+tiles:
+  side: 512 # metres, a part of the ground as the cameras move
+board:
+  corner: 5 # metres, the radius a junction's kerbs round its corners at
+  # the island's census: every junction laid, one roundabout whose sectors close round no
+  # island (half of it on a bridge, levels being a stage of their own); the level is kept with
+  # it, none more, and with no more cells of the game's than the game's ceiling
+  allow: {unlaid: 0, open: 1, cells: 409600}
+  roads: # how a road of each class lies across: metres
+    # an expressway (the VR1, OpenStreetMap's motorroad=yes, sidewalk=no, foot=no): its lanes
+    # 3.5 m and a berm of 0.25 m, its two carriageways' lines lying 7.6 m apart on the map and
+    # a wider one overlapping the other; a slip road's one lane 3.5 m with a hard shoulder of
+    # 1 m; no kerb, no pavement, the berm level with them (a deck's concrete edge)
+    motorway: {lanes: 2, lane: 3.5, verge: 0.25, sidewalk: "no"}
+    motorway_link: {lanes: 1, lane: 4.5, verge: 1, sidewalk: "no"}
+    trunk: {lanes: 2, lane: 3.5, verge: 0.25, sidewalk: "no"}
+    trunk_link: {lanes: 1, lane: 4.5, verge: 1, sidewalk: "no"}
+    primary: {lanes: 2, lane: 3.5, walk: 2, kerb: 0.12, verge: 1.5}
+    primary_link: {lanes: 1, lane: 3.5, walk: 2, kerb: 0.12, verge: 1.5, sidewalk: "no"}
+    secondary: {lanes: 2, lane: 3, walk: 2, kerb: 0.12, verge: 1.5}
+    secondary_link: {lanes: 1, lane: 3, walk: 2, kerb: 0.12, verge: 1.5, sidewalk: "no"}
+    tertiary: {lanes: 2, lane: 3, walk: 2, kerb: 0.12, verge: 1.5}
+    tertiary_link: {lanes: 1, lane: 3, walk: 2, kerb: 0.12, verge: 1.5, sidewalk: "no"}
+    unclassified: {lanes: 2, lane: 3, walk: 2, kerb: 0.12, verge: 1.5}
+    residential: {lanes: 2, lane: 3, walk: 2, kerb: 0.12, verge: 1.5}
+    living_street: {lanes: 1, lane: 3, walk: 2, kerb: 0.12, verge: 1.5, sidewalk: "no"}
+    service: {lanes: 1, lane: 3, walk: 2, kerb: 0.12, verge: 1, sidewalk: "no"}
+    track: {lanes: 1, lane: 2.5, verge: 0.5}
+    track/grade1: {lanes: 1, lane: 3, verge: 0.5}
+    pedestrian: {lanes: 1, lane: 4, verge: 1.5}
+    footway: {lane: 2, verge: 0.5} # a pavement the map draws as a line of its own, no kerb
+    steps: {lane: 2, kerb: 0.12, verge: 0.5} # a flight of steps
+    crossing: {lane: 4} # a crossing's width along the road, where the map gives none
+    parking: {} # car parks, laid on the ground
