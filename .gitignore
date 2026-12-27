@@ -36,3 +36,7 @@
 # A worktree's workspace file, which the root rule above would otherwise keep
 go.work
 go.work.sum
+
+# the island's level, written by make map from sources/: too large to keep
+/madeira/geography/
+/madeira/geography.yaml

@@ -1,0 +1,98 @@
+# The board: the cells of the level baked (make level), each of the kind of cell its map's kind is
+# laid as, mosaic/site's kinds by their numbers and then the ground's own and the sea's, and its
+# ground drawn as the kinds of its surface say (the mosaic's, its sea, its streams' and its
+# levadas' water).
+geography:
+  board:
+    0: lane
+    1: pavement
+    2: verge
+    3: middle
+    4: sector
+    5: island
+    6: bank
+    7: separator
+    8: islet
+    9: square
+    10: pedestrian
+    11: footway
+    12: green
+    13: track
+    14: crossing
+    15: steps
+    16: car park
+    17: building
+    18: earth
+    19: sea
+    # the paved ground of the town's built-up blocks, the cover level.go paves them under
+    20: yard
+  surfaces:
+    0: earth
+    1: lane
+    2: pavement
+    3: verge
+    4: bank
+    5: middle
+    6: square
+    7: separator
+    8: footway
+    9: green
+    10: track
+    11: crossing
+    12: steps
+    13: car park
+    14: sea
+    15: stream
+    16: channel
+    18: yard
+    # a bridge's piers and its guardrails, the surfaces level.go bakes them as
+    20: concrete
+    21: steel
+# The roads off the ground the level keeps as storeys of its cells: its decks are the bridges and
+# the VR1's viaducts, its tubes the tunnels.
+board:
+  entities:
+    - {kind: bridge, storeys: true}
+    - {kind: tunnel, storeys: true}
+    # the town's buildings, by what cmd/window tags their outlines as
+    - {kind: hipped house, footprints: hipped}
+    - {kind: gabled house, footprints: gabled}
+    - {kind: flat block, footprints: flat}
+    - {kind: shed, footprints: shed}
+    # those standing on their own outlines, no rectangles
+    - {kind: tenement, footprints: tenement}
+    - {kind: slab, footprints: slab}
+    - {kind: elementar, footprints: elementar}
+    - {kind: pescador, footprints: pescador}
+    - {kind: alpendre, footprints: alpendre}
+    - {kind: sobrado, footprints: sobrado}
+    - {kind: venda, footprints: venda}
+    - {kind: quinta, footprints: quinta}
+    - {kind: moradia, footprints: moradia}
+    - {kind: predio, footprints: predio}
+    - {kind: moderna, footprints: moderna}
+    - {kind: bloco, footprints: bloco}
+    # the town's trees and flowers, each over the whole window: on the lawn along the
+    # pavements, on the roads' green, and on the open ground
+    - {kind: avenue trees, from: [0, 0], to: [2048, 2560]}
+    - {kind: street green, from: [0, 0], to: [2048, 2560]}
+    - {kind: gardens, from: [0, 0], to: [2048, 2560]}
+    # the landmarks, each a model on the middle of its outline's box turned as its walls run
+    # (cmd/window logs both), metres east and south of the window's north-west corner; the
+    # ground under them is laid as any building's (building=landmark, by which nothing stands)
+    - {kind: sé, mid: [1054.01, 2065.12], size: [58.7, 37.4], turn: -19.63, floors: 1}
+    - {kind: fortaleza do pico, mid: [290.00, 1768.52], size: [71.7, 62.2], turn: 32.19, floors: 1}
+    - {kind: fortaleza de são lourenço, mid: [864.10, 2169.09], size: [100.3, 82.2], turn: -4.43,
+       floors: 1}
+    - {kind: fortaleza de são tiago, mid: [1948.20, 2235.83], size: [85.6, 51.3], turn: 15.58,
+       floors: 1}
+# The walkers, each where its row says, [x, y] in metres east and south of the window's
+# north-west corner: in the pedestrian streets by the Sé, on the pavements east and west of it
+# and by a crossing further east.
+units:
+  - {kind: walker, side: player, start: [1045.5, 1993], at: [1045.5, 1993]}
+  - {kind: walker, side: player, start: [1075.5, 2022], at: [1075.5, 2022]}
+  - {kind: walker, side: player, start: [999.9, 2060.9], at: [999.9, 2060.9]}
+  - {kind: walker, side: player, start: [1112, 1988.7], at: [1112, 1988.7]}
+  - {kind: walker, side: player, start: [1031.4, 1979.2], at: [1031.4, 1979.2]}
+  - {kind: walker, side: player, start: [1060.7, 1970.3], at: [1060.7, 1970.3]}
